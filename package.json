@@ -1,0 +1,16 @@
+{
+  "name": "qian-dao-le-mei-webhook",
+  "version": "1.0.0",
+  "description": "籤到了沒：AI 解籤師 Dialogflow ES webhook",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
